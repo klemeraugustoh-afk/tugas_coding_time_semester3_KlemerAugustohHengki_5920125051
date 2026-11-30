@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crossbrowser Downloadadle Fonts Example</title>
+    <style>
+        @font-face {font-family: "mufferaw"; src: url(MUFFERAW.ttf);}
+
+        p { font-family: serif; font-size: 5em;}
+        p#muff { font-family: "Mufferaw", serif;}
+    </style>
+
+    
+     <style type="text/css" media="screen">
+    /* @font-face IE BOT rules */
+    @font-face{ font-family: "Mufferaw"; font-style: normal; font-weight: normal; src: url(mufferaw.eot);}
+
+    </style>
+    <![endif] -->
+</head>
+<body>
+  <p id="muff"> This should be Muffraw a True Type font. </p>
+  <p> This should be the standard serif font. </p>
+</body>
+</html>

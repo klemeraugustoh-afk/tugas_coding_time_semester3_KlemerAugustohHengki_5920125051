@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>behavior and binding Example</title>
+    <style> 
+
+        #clickable{behavior: url(hello.htc);-moz-binding: url(hello.xml);
+        binding: url(hello.xml);}
+    </style>
+</head>
+<body>
+    <p>Just a regular paragraph.</p>
+    <p id="clickable">I'm special click me.</p>
+    <p>Just a regular paragraph.</p>
+</body>
+</html>
